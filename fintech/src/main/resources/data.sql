@@ -1,0 +1,2 @@
+-- Datos de prueba (opcional, puede estar vacío)
+-- INSERT INTO transactions (amount, commission) VALUES (1000.00, 20.00);
